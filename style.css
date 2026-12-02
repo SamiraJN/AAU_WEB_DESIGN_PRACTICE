@@ -1,0 +1,247 @@
+
+/* General styles */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --brand: #98003f;
+    --accent: #e6b437;
+    --text: #222222;
+    --surface: #f8f6f1;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin-inline: auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Navigation */
+
+.header {
+    background: var(--brand);
+    color: white;
+    padding: 15px 0;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.logo {
+    margin: 0;
+}
+
+.main-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Hero section */
+
+.hero {
+    background: var(--surface);
+    padding: 70px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 6vw, 4rem);
+    color: var(--brand);
+    line-height: 1.2;
+}
+
+.subtitle {
+    color: var(--brand);
+    font-weight: bold;
+}
+
+.hero-button {
+    display: inline-block;
+    background: var(--brand);
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+
+/* Cards */
+
+.section {
+    padding-block: 50px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    background: var(--surface);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+
+/* Registration form */
+
+.form-wrapper {
+    max-width: 650px;
+    margin-inline: auto;
+    padding: 30px;
+    background: var(--surface);
+    border-radius: 12px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 4px solid var(--accent);
+    outline-offset: 2px;
+}
+
+input:valid {
+    border-color: green;
+}
+
+input:invalid {
+    border-color: #b00020;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-top: 6px;
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+}
+
+.checkbox-group input:checked + label {
+    color: var(--brand);
+    font-weight: bold;
+}
+
+
+/* Register button */
+
+button {
+    width: 100%;
+    padding: 14px 24px;
+    background: var(--brand);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #72002f;
+}
+
+button:focus-visible {
+    outline: 4px solid var(--accent);
+    outline-offset: 3px;
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* Footer */
+
+.footer {
+    background: var(--brand);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Tablet and desktop */
+
+@media (min-width: 768px) {
+
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .main-nav {
+        flex-direction: row;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1000px) {
+
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}

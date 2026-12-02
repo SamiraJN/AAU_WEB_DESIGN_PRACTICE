@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Tedy Afro Fan Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <h2 class="logo">Tedy Afro</h2>
+
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#albums">Albums</a>
+            <a href="#events">Events</a>
+            <a href="#register">Register</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <p class="subtitle">WELCOME TO THE FAN COMMUNITY</p>
+
+            <h1>Feel the Music.<br>Join the Family.</h1>
+
+            <p>
+                Connect with fellow fans, discover music,
+                and stay updated on upcoming events.
+            </p>
+
+            <a href="#register" class="hero-button">
+                Join the Fan Club
+            </a>
+        </div>
+    </section>
+
+    <section class="container section" id="albums">
+        <h2>Explore the Music</h2>
+
+        <div class="cards">
+            <article class="card">
+                <h3>Latest Albums</h3>
+                <p>Discover the latest music releases.</p>
+            </article>
+
+            <article class="card" id="events">
+                <h3>Upcoming Events</h3>
+                <p>Stay informed about concerts and shows.</p>
+            </article>
+
+            <article class="card">
+                <h3>Fan Community</h3>
+                <p>Become part of the music community.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="container section" id="register">
+        <div class="form-wrapper">
+
+            <h2>Join the Fan Club</h2>
+
+            <p>
+                Register to become part of the community.
+            </p>
+
+            <form action="#" method="get">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+
+                    <input type="text"
+                           id="fullname"
+                           name="fullname"
+                           placeholder="Enter your full name"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="example@email.com"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country</label>
+
+                    <select id="country"
+                            name="country"
+                            required>
+                        <option value="">Choose your country</option>
+                        <option value="ethiopia">Ethiopia</option>
+                        <option value="saudi-arabia">Saudi Arabia</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Why do you love the music?</label>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="4"
+                              placeholder="Write something..."></textarea>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox"
+                           id="updates"
+                           name="updates">
+
+                    <label for="updates">
+                        I want to receive updates about events.
+                    </label>
+                </div>
+
+                <button type="submit">
+                    Register Now
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Tedy Afro Fan Portal</p>
+</footer>
+
+</body>
+</html>
